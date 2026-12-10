@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "name": "키보드 보정",
+  "identifier": "keyboard_fit",
+  "author": "sodrmf",
+  "github": "https://github.com/sodrmf/lumiverse-keyboard-fit",
+  "homepage": "https://github.com/sodrmf/lumiverse-keyboard-fit",
+  "description": "모바일 키보드가 올라올 때 가려지는 입력칸을 어느 화면에서든 자동으로 키보드 위로 올려 줍니다.",
+  "permissions": [],
+  "entry_frontend": "frontend.js",
+  "minimum_lumiverse_version": "1.2.5"
+}
